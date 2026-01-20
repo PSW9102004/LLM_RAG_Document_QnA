@@ -1,11 +1,11 @@
 [tool.poetry]
-name = "langchain-crash-course"
+name = "prathamesh-wagh"
 version = "0.1.0"
-description = "Everything you need to know to get started with LangChain"
-authors = ["bhancock_ai <brandon@brandonhancock.io>"]
+description = "context aware rag"
+authors = ["Prathamesh wagh <https://github.com/PSW9102004>"]
 
 [tool.poetry.dependencies]
-python = ">=3.10.0,<3.12"
+python = ">=3.10.0,<3.13"
 langchain-openai = "^0.1.8"
 python-dotenv = "^1.0.1"
 langchain = "^0.2.1"
